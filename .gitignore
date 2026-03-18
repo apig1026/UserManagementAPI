@@ -1,0 +1,42 @@
+## C#/.NET
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+## Visual Studio
+.vs/
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## User-specific
+*.DotSettings.user
+launchSettings.json
+
+## NuGet
+**/packages/
+
+## Build results
+[Bb]uild[Ll]og.*
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+## Claude
+.claude/
+
+## Markdown
+*.md
